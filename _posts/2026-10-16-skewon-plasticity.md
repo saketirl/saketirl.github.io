@@ -51,6 +51,7 @@ related: false
   .page__content .sk-meta p { margin: 0; }
   .page__content .sk-meta .sk-authors { font-size: 1.05em; font-weight: 600; margin-top: 0.7em; }
   .page__content .sk-meta .sk-affil { font-size: 0.9em; color: #666; }
+  .page__content .sk-meta .sk-paper { font-size: 0.9em; margin-top: 0.5em; }
   .sk-hero { display: grid; grid-template-columns: 280fr 374fr 386fr; column-gap: 1.6em; row-gap: 1.2em; align-items: start; }
   .sk-hero figure { display: block; margin: 0; }
   .sk-hero img { display: block; width: 100%; height: auto; margin: 0; border-radius: 4px; }
@@ -62,9 +63,10 @@ related: false
 </style>
 
 <div class="sk-meta">
-  <span class="sk-badge">Under review</span>
+  <span class="sk-badge">Accepted at the Pretrain to Adapt Workshop, CoRL 2026</span>
   <p class="sk-authors">Saket Tiwari, Yao Qin</p>
   <p class="sk-affil">University of California, Santa Barbara (UCSB)</p>
+  <p class="sk-paper"><a href="/files/plasticity-skewon-corl2026.pdf">Paper (PDF)</a> &middot; <a href="/publication/plasticity-skewon">Publication page</a></p>
 </div>
 
 <figure class="sk-fig">

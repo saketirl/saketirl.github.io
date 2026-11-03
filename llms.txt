@@ -29,6 +29,7 @@ Homepage: https://saketirl.github.io
 ## Selected publications
 
 - Geometry of Neural Reinforcement Learning in Continuous State and Action Spaces — ICLR 2025 (**Oral, top 1.8%**)
+- Preserving Plasticity in Continual Robot Learning from Pixels with Stiefel-Constrained Optimization — Pretrain to Adapt Workshop, CoRL 2026
 - Spectral Collapse Drives Loss of Plasticity in Deep Continual Learning — ICML 2026
 - From Ticks to Flows: Dynamics of Neural Reinforcement Learning in Continuous Environments — ICLR 2026
 - Stiefel Manifold Optimization Accelerates Reinforcement Learning — Finding the Frame Workshop, RLC 2026
@@ -51,7 +52,8 @@ Full list: https://saketirl.github.io/publications/
 - [Preserving Plasticity in Continual Robot Learning](https://saketirl.github.io/posts/2026/10/skewon-plasticity/)
   — loss of plasticity in pixel-based continual control, a Stiefel-constrained optimizer
   that sustains learning over long task streams, and a Gram-preserving variant for
-  continual fine-tuning of a pretrained VLA on a real robot arm.
+  continual fine-tuning of a pretrained VLA on a real robot arm. Companion to the
+  Pretrain to Adapt Workshop (CoRL 2026) paper: https://saketirl.github.io/files/plasticity-skewon-corl2026.pdf
 
 ## Contact
 
