@@ -63,10 +63,10 @@ related: false
 </style>
 
 <div class="sk-meta">
-  <span class="sk-badge">Accepted at the Pretrain to Adapt Workshop, CoRL 2026</span>
+  <span class="sk-badge">Accepted at ICLR 2027</span>
   <p class="sk-authors">Saket Tiwari, Yao Qin</p>
   <p class="sk-affil">University of California, Santa Barbara (UCSB)</p>
-  <p class="sk-paper"><a href="/files/plasticity-skewon-corl2026.pdf">Paper (PDF)</a> &middot; <a href="/publication/plasticity-skewon">Publication page</a></p>
+  <p class="sk-paper"><a href="https://openreview.net/pdf?id=yuA7HsZIhg">Paper (OpenReview)</a> &middot; <a href="/publication/plasticity-skewon">Publication page</a></p>
 </div>
 
 <figure class="sk-fig">
